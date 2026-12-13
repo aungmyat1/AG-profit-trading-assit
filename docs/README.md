@@ -356,6 +356,7 @@ research eligibility. Its contract is
   — fail-closed validation contract for friction and machine-testable assurance manifest
   proving contiguous gate ordering, protected-data firewall enforcement, and unavailable-cost
   handling.
+- [`validation/ASW_V112_EURUSD_2025H1_BACKTEST_REQUIREMENTS.md`](validation/ASW_V112_EURUSD_2025H1_BACKTEST_REQUIREMENTS.md) — frozen requirements for the ASW v1.1.2 EURUSD 2025-H1 MT5 backtest (research only, not run).
 - [`../artifacts/validation/AG_VALIDATION_SYSTEM_ASSURANCE_V1_manifest.json`](../artifacts/validation/AG_VALIDATION_SYSTEM_ASSURANCE_V1_manifest.json)
   — machine-testable assurance manifest.
 - [`status/AG_VALIDATION_CYCLE_1_FOUNDATION_FREEZE_RECORD.md`](status/AG_VALIDATION_CYCLE_1_FOUNDATION_FREEZE_RECORD.md)

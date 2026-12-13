@@ -1,9 +1,19 @@
 {
   "servers": {
-    "mt5ReadOnly": {
+    "mt5": {
       "type": "stdio",
-      "command": "node",
-      "args": ["web/scripts/start_mt5_mcp.mjs"]
+      "command": "C:\\Users\\aungp\\AppData\\Roaming\\MetaQuotes\\Terminal\\9BB124B7D418C7FB69DF2865535BA9BF\\mt5-1144985\\claude\\chat_bridge\\.venv\\Scripts\\python.exe",
+      "cwd": "C:\\Users\\aungp\\AppData\\Roaming\\MetaQuotes\\Terminal\\9BB124B7D418C7FB69DF2865535BA9BF\\mt5-1144985\\claude\\chat_bridge",
+      "args": [
+        "-m",
+        "chat_bridge.server",
+        "--stdio",
+        "--config",
+        "C:\\Users\\aungp\\AppData\\Roaming\\MetaQuotes\\Terminal\\9BB124B7D418C7FB69DF2865535BA9BF\\mt5-1144985\\claude\\chat_bridge\\config.json"
+      ],
+      "env": {
+        "PYTHONPATH": "C:\\Users\\aungp\\AppData\\Roaming\\MetaQuotes\\Terminal\\9BB124B7D418C7FB69DF2865535BA9BF\\mt5-1144985\\claude\\chat_bridge"
+      }
     },
     "bybit": {
       "type": "stdio",
